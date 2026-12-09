@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Launch Video"
+  short_description: "Direct, render and verify app launch videos"
+  default_prompt: "Use $app-launch-video to make a launch film from my app's real workflow and brand assets."
